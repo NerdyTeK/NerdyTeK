@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug in a NerdyTeK WoW addon
+    url: https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/issues/new/choose
+    about: The addons moved to their own page. Report it there (or type /nt bug in the game).
+  - name: Report a bug in NerdyTeK Music
+    url: https://github.com/NerdyTeK/NerdyTeK-Music/issues/new
+    about: Problems with the music bar.
