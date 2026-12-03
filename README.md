@@ -5,7 +5,7 @@
 <h1 align="center">TeK · NerdyTeK</h1>
 
 <p align="center">
-  Free addons for <b>World of Warcraft: Forever</b>, and a music bar for Windows.<br>
+  Free addons for <b>World of Warcraft: Forever</b>, and two small Windows apps for gaming and streaming.<br>
   Made to look good, stay out of the way, and explain themselves.
 </p>
 
@@ -25,9 +25,9 @@ Four addons that share one look and one coin on your minimap. **For World of War
 | Addon | What it does |
 |---|---|
 | **[Alerts](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Alerts/README.md)** | Big crit alerts in three tiers, interrupt warnings and PvP kill streaks. Only your own crits count. |
-| **[Emotes](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Emotes/README.md)** | Every emote on a wheel, a bar or a searchable window, with favourites and chains. |
+| **[Emotes](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Emotes/README.md)** | Every emote on a wheel, a bar or a searchable window, with favourites and chains you build by clicking. |
 | **[Journal](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Journal/README.md)** | Writes your character's story while you play, and reads the game's own statistics into it. |
-| **[Flight Games](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_FlightGames/README.md)** | An arcade of eight games and a pretend-chips casino for long flight paths. |
+| **[Flight Games](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_FlightGames/README.md)** | An arcade of eight games, a pretend-chips casino and trivia for long flight paths. |
 
 <p>
   <img src="https://raw.githubusercontent.com/NerdyTeK/NerdyTeK-WoW-Addons/main/docs/img/supercrit.webp" width="32%" alt="SUPER CRIT alert">
@@ -39,11 +39,27 @@ Four addons that share one look and one coin on your minimap. **For World of War
 
 ### [NerdyTeK Music](https://github.com/NerdyTeK/NerdyTeK-Music)
 
-A small now-playing bar for Windows that floats on top of your game: the cover, the song, play / pause / next, and
-hotkeys that work in game. Works with Apple Music, Spotify and VLC. A full screen mode turns the cover and your music
-into moving visuals.
+A small now-playing bar for Windows that floats on top of your game: the cover, the song, play / pause / next and its
+own volume slider. Your keyboard's media keys keep working. Works with Apple Music, Spotify and VLC. A full screen mode
+turns the cover and your music into moving visuals.
 
 **[Download](https://github.com/NerdyTeK/NerdyTeK-Music/releases/latest)** · **[What it does and is it safe](https://github.com/NerdyTeK/NerdyTeK-Music#readme)**
+
+### [NerdyTeK GoXLR](https://github.com/NerdyTeK/NerdyTeK-GoXLR) (beta)
+
+A small, clean control panel for the TC-Helicon GoXLR. Your four faders and your mic in a little bar on top of your
+game, and a full window one click away: mixer, routing, mic, effects, lights, sampler, scenes and Windows sound. Works
+through the free GoXLR Utility. It is a beta: it opens in Preview, which cannot change your sound, and it has a
+**Report a problem** button.
+
+**[Download](https://github.com/NerdyTeK/NerdyTeK-GoXLR/releases/latest)** · **[What it does and is it safe](https://github.com/NerdyTeK/NerdyTeK-GoXLR#readme)**
+
+### [Both apps in one download](https://github.com/NerdyTeK/NerdyTeK-Apps)
+
+NerdyTeK Music and NerdyTeK GoXLR each work alone. Run both and they link: the mixer's bar docks under the Music bar and
+moves with it. One zip with both and a **Start BOTH** file.
+
+**[Download the bundle](https://github.com/NerdyTeK/NerdyTeK-Apps/releases/latest)**
 
 ---
 
