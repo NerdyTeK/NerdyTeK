@@ -25,7 +25,7 @@ Four addons that share one look and one coin on your minimap. **For World of War
 | Addon | What it does |
 |---|---|
 | **[Alerts](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Alerts/README.md)** | Big crit alerts in three tiers, interrupt warnings and PvP kill streaks. Only your own crits count. |
-| **[Emotes](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Emotes/README.md)** | Every emote on a wheel, a bar or a searchable window, with favourites and chains you build by clicking. |
+| **[Emotes](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Emotes/README.md)** | Every emote on a wheel, a bar or a searchable window, with favorites and chains you build by clicking. |
 | **[Journal](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_Journal/README.md)** | Writes your character's story while you play, and reads the game's own statistics into it. |
 | **[Flight Games](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/blob/main/NerdyTeK_FlightGames/README.md)** | An arcade of eight games, a pretend-chips casino and trivia for long flight paths. |
 
