@@ -5,7 +5,7 @@
 <h1 align="center">TeK · NerdyTeK</h1>
 
 <p align="center">
-  Free addons for <b>World of Warcraft: Forever</b>, and two small Windows apps for gaming and streaming.<br>
+  Free addons for <b>World of Warcraft: Forever</b>, and three small Windows apps for gaming and streaming.<br>
   Made to look good, stay out of the way, and explain themselves.
 </p>
 
@@ -53,6 +53,14 @@ through the free GoXLR Utility. It is a beta: it opens in Preview, which cannot 
 **Report a problem** button.
 
 **[Download](https://github.com/NerdyTeK/NerdyTeK-GoXLR/releases/latest)** · **[What it does and is it safe](https://github.com/NerdyTeK/NerdyTeK-GoXLR#readme)**
+
+### [NerdyTeK Audio](https://github.com/NerdyTeK/NerdyTeK-Audio) (beta)
+
+A small, clean volume mixer for Windows, for any speakers, headset or mic. Your main volume, your mic and every app in a
+little bar on top of your game, or pin up to five tiles of your own. It only changes a volume or a mute, and only when
+you move it.
+
+**[Download](https://github.com/NerdyTeK/NerdyTeK-Audio/releases/latest)** · **[What it does and is it safe](https://github.com/NerdyTeK/NerdyTeK-Audio#readme)**
 
 ### [Both apps in one download](https://github.com/NerdyTeK/NerdyTeK-Apps)
 
