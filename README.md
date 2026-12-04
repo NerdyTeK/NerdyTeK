@@ -5,7 +5,7 @@
 <h1 align="center">TeK · NerdyTeK</h1>
 
 <p align="center">▶ <a href="https://youtu.be/b1dP_FlbFqk"><b>Watch the 3-minute video of everything</b></a></p>
-<p align="center">Shorts: <a href="https://youtube.com/shorts/TZqbY7hLOuY">Alerts</a> · <a href="https://youtube.com/shorts/UndzkRkZQaw">Emotes</a> · <a href="https://youtube.com/shorts/mYCQyRxg4WM">Journal</a> · <a href="https://youtube.com/shorts/UpCaUGCG5N4">Flight Games</a> · <a href="https://youtube.com/shorts/zGj213O88WY">Music + Audio</a></p>
+<p align="center">Shorts: <a href="https://youtube.com/shorts/TZqbY7hLOuY">Alerts</a> · <a href="https://youtube.com/shorts/UndzkRkZQaw">Emotes</a> · <a href="https://youtube.com/shorts/mYCQyRxg4WM">Journal</a> · <a href="https://youtube.com/shorts/UpCaUGCG5N4">Flight Games</a> · <a href="https://youtube.com/shorts/zGj213O88WY">Music + Audio</a> · <a href="https://youtube.com/shorts/s_lJos79LuA">Visualizer</a> · <a href="https://youtube.com/shorts/J-i83GZlR0M">GoXLR mixer</a> · <a href="https://youtube.com/shorts/teu97bxVQNc">All three apps</a></p>
 
 <p align="center">
   Free addons for <b>World of Warcraft: Forever</b>, and three small Windows apps for gaming and streaming.<br>
