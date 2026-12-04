@@ -4,6 +4,8 @@
 
 <h1 align="center">TeK · NerdyTeK</h1>
 
+<p align="center">▶ <a href="https://youtu.be/b1dP_FlbFqk"><b>Watch the 3-minute video of everything</b></a></p>
+
 <p align="center">
   Free addons for <b>World of Warcraft: Forever</b>, and three small Windows apps for gaming and streaming.<br>
   Made to look good, stay out of the way, and explain themselves.
