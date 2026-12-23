@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NerdyTeK/NerdyTeK-WoW-Addons/main/docs/img/coin.png" width="110" alt="The TeK coin">
+  <img src="https://raw.githubusercontent.com/NerdyTeK/NerdyTeK/main/img/tek.png" width="130" alt="The TeK logo">
 </p>
 
 <h1 align="center">TeK · NerdyTeK</h1>
