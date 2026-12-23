@@ -4,16 +4,19 @@
 
 <h1 align="center">TeK · NerdyTeK</h1>
 
-<p align="center">▶ <a href="https://youtu.be/b1dP_FlbFqk"><b>Watch the 3-minute video of everything</b></a></p>
+<p align="center">▶ <a href="https://youtu.be/b1dP_FlbFqk"><b>Watch the WoW addons video (3 min)</b></a></p>
 <p align="center">WoW Shorts: <a href="https://youtube.com/shorts/TZqbY7hLOuY">Alerts</a> · <a href="https://youtube.com/shorts/UndzkRkZQaw">Emotes</a> · <a href="https://youtube.com/shorts/mYCQyRxg4WM">Journal</a> · <a href="https://youtube.com/shorts/UpCaUGCG5N4">Flight Games</a></p>
+<p align="center">Home Base: <a href="https://youtu.be/dERcaFk_mi4">Full guide</a> · <a href="https://youtu.be/Snc-SDqlWes">Film</a> · <a href="https://youtube.com/shorts/fr3otYTkJGw">Short</a></p>
 <p align="center">Audio apps: <a href="https://youtu.be/2jPUFPE1hp8">Full guide</a> · <a href="https://youtu.be/GKbp9LlBJrc">Film</a> · <a href="https://youtube.com/shorts/0D9K0Fo5xUQ">Short</a></p>
 
 <p align="center">
-  Free addons for <b>World of Warcraft: Forever</b>, and three small Windows apps for gaming and streaming.<br>
+  Free addons for <b>World of Warcraft: Forever</b>, three small Windows apps for gaming and streaming,<br>
+  and <b>Home Base</b>, one window that lets Claude and ChatGPT work on the same projects.<br>
   Made to look good, stay out of the way, and explain themselves.
 </p>
 
 <p align="center">
+  <a href="https://github.com/NerdyTeK/Home-Base/releases/latest"><img src="https://img.shields.io/github/v/release/NerdyTeK/Home-Base?label=Home%20Base&style=for-the-badge&color=2fbf71" alt="Latest Home Base release"></a>
   <a href="https://github.com/NerdyTeK/NerdyTeK-WoW-Addons/releases/latest"><img src="https://img.shields.io/github/v/release/NerdyTeK/NerdyTeK-WoW-Addons?label=WoW%20addons&style=for-the-badge&color=b37dff" alt="Latest WoW addons release"></a>
   <a href="https://github.com/NerdyTeK/NerdyTeK-Music/releases/latest"><img src="https://img.shields.io/github/v/release/NerdyTeK/NerdyTeK-Music?label=NerdyTeK%20Music&style=for-the-badge&color=ff4d4d" alt="Latest NerdyTeK Music release"></a>
 </p>
@@ -21,6 +24,16 @@
 ---
 
 ## Projects
+
+### [Home Base](https://github.com/NerdyTeK/Home-Base) (new, test version)
+
+One window for all your projects, shared by you, Claude and ChatGPT. Your AIs take turns on the same project, you see
+live who is doing what, and every project has one clear next step. New to AI? The Learn page has 16 short lessons in
+plain words. Your notes stay on your PC.
+
+<p><a href="https://github.com/NerdyTeK/Home-Base"><img src="https://raw.githubusercontent.com/NerdyTeK/Home-Base/main/docs/window.png" width="70%" alt="The Home Base window with made-up projects"></a></p>
+
+**[Download](https://github.com/NerdyTeK/Home-Base/releases/latest)** · **[What it does](https://github.com/NerdyTeK/Home-Base#readme)** · **[Report a problem](https://github.com/NerdyTeK/Home-Base/issues/new/choose)**
 
 ### [NerdyTeK WoW Addons](https://github.com/NerdyTeK/NerdyTeK-WoW-Addons)
 
@@ -66,7 +79,7 @@ you move it.
 
 **[Download](https://github.com/NerdyTeK/NerdyTeK-Audio/releases/latest)** · **[What it does and is it safe](https://github.com/NerdyTeK/NerdyTeK-Audio#readme)**
 
-### [Both apps in one download](https://github.com/NerdyTeK/NerdyTeK-Apps)
+### [Music and GoXLR in one download](https://github.com/NerdyTeK/NerdyTeK-Apps)
 
 NerdyTeK Music and NerdyTeK GoXLR each work alone. Run both and they link: the mixer's bar docks under the Music bar and
 moves with it. One zip with both and a **Start BOTH** file.
