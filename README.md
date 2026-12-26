@@ -6,8 +6,8 @@
 
 <p align="center">▶ <a href="https://youtu.be/b1dP_FlbFqk"><b>Watch the WoW addons video (3 min)</b></a></p>
 <p align="center">WoW Short: <a href="https://youtube.com/shorts/MPIum-NgTVI">four addons for raid night</a></p>
-<p align="center">Home Base: <a href="https://youtu.be/dERcaFk_mi4">Full guide</a> · <a href="https://youtu.be/Snc-SDqlWes">Film</a> · <a href="https://youtube.com/shorts/oH_PcMvsRCc">Short</a></p>
-<p align="center">Audio apps: <a href="https://youtu.be/2jPUFPE1hp8">Full guide</a> · <a href="https://youtu.be/GKbp9LlBJrc">Film</a> · <a href="https://youtube.com/shorts/WygQFlbVdt0">Short</a></p>
+<p align="center">Home Base: <a href="https://youtu.be/dERcaFk_mi4">Full guide</a> · <a href="https://youtube.com/shorts/oH_PcMvsRCc">Short</a></p>
+<p align="center">Audio apps: <a href="https://youtu.be/2jPUFPE1hp8">Full guide</a> · <a href="https://youtube.com/shorts/WygQFlbVdt0">Short</a></p>
 
 <p align="center">
   Free addons for <b>World of Warcraft: Forever</b>, three small Windows apps for gaming and streaming,<br>
